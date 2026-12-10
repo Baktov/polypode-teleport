@@ -119,6 +119,7 @@ voir [`LICENSE-TeleportMenu.txt`](LICENSE-TeleportMenu.txt).
 
 ## Version
 
+`1.5.0` : avec Polypode 2.36, les textes de ses fenêtres suivent l'option **Police du thème Polypode** (police du jeu, Alegreya Sans, Arial Narrow ou Fira Sans Light), changée tout de suite. Avec un autre thème, ou une version plus ancienne de Polypode, rien ne change.
 `1.4.0` : avec Polypode 2.29, la fenêtre s'ouvre en **tiroir** contre la fenêtre Polypode, s'y aimante ou prend la place de la **fenêtre unique**, selon l'option « Placement des fenêtres » de Polypode. Jamais déplacée en combat (boutons sécurisés).
 `1.3.3` : licence libre **GNU GPL version 3** (fichier `LICENSE`) ; mention de la licence MIT de TeleportMenu pour les listes qui en viennent (`LICENSE-TeleportMenu.txt`).
 

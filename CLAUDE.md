@@ -23,6 +23,8 @@ directement ce rôle.
 
 ## Dépendances vers Polypode (API publique utilisée)
 
+`P.Font(nom)` (si présente, Polypode 2.36 : police du thème Polypode) : tous les noms d'objets de police du jeu (`CreateFontString`, `SetFontObject`) passent par la locale `Font = P.Font or function(name) return name end` de chaque fichier ; thème Polypode, objet de Polypode à la police choisie, changée à chaud ; sinon le nom tel quel.
+
 `P.AddTitleButton`, `P.RegisterSlashCommand`, `P.RegisterMessageHandler`, `P.RegisterPeerCallback`,
 `P.WhisperOnline`, `P.IsSender`, `P.MAX_MESSAGE_LENGTH`, `P.GetTeamToken`, `P.GetCharKey`,
 `P.GetDisplayName`, `P.db.roster`, `P.SortedKeyItems`, `P.IsSoloMode`, `P.GetSelectedTeam`,

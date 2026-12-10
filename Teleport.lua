@@ -2,6 +2,7 @@
 
 local _, ns = ...
 local P = Polypode -- dépendance obligatoire (## Dependencies: Polypode), chargée avant nous
+local Font = P.Font or function(name) return name end -- police du thème Polypode (Polypode 2.36)
 local L = ns.L
 
 -- Une ligne par destination (Destinations.lua), une colonne par membre de l'équipe sélectionnée :
@@ -657,7 +658,7 @@ local function DecorateRow(row, data)
 	for i, key in ipairs(columns) do
 		local cell = row.cells[i]
 		if not cell then
-			cell = row:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall")
+			cell = row:CreateFontString(nil, "OVERLAY", Font("GameFontHighlightSmall"))
 			cell:SetJustifyH("CENTER")
 			cell:SetWordWrap(false)
 			row.cells[i] = cell
@@ -750,7 +751,7 @@ local function LayoutColumns()
 	for i, key in ipairs(columns) do
 		local header = headers[i]
 		if not header then
-			header = listPanel:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+			header = listPanel:CreateFontString(nil, "OVERLAY", Font("GameFontNormalSmall"))
 			header:SetJustifyH("CENTER")
 			header:SetWordWrap(false)
 			headers[i] = header
@@ -804,7 +805,7 @@ local function Build()
 		requested = nil -- rouverte, la fenêtre montre de nouveau le tableau complet
 	end)
 
-	local title = frame:CreateFontString(nil, "OVERLAY", "GameFontNormalLarge")
+	local title = frame:CreateFontString(nil, "OVERLAY", Font("GameFontNormalLarge"))
 	title:SetPoint("TOP", 0, -14)
 	title:SetText(L["Polypode Téléports"])
 	frame.TitleText = title
