@@ -615,18 +615,18 @@ local function ShowRowTooltip(row)
 			local bind = BindOf(key)
 			GameTooltip:AddDoubleLine(P.GetDisplayName(key), bind and bind ~= "" and bind or "?", 1, 1, 1, 1, 1, 1)
 		end
-		GameTooltip:AddLine(L["En orange : lié ailleurs que le premier personnage de l'équipe."], 0.6, 0.6, 0.6, true)
+		GameTooltip:AddLine(L["En orange : lié ailleurs que le premier personnage de l'équipe."], 0.6, 0.6, 0.6)
 	elseif data.section then
 		GameTooltip:AddLine(SectionLabel(ns.SECTION_BY_ID[data.section]))
-		GameTooltip:AddLine(L["Nombre de téléports prêts par personnage."], 1, 1, 1, true)
-		GameTooltip:AddLine(L["Clic : replier ou déplier la section."], 0.6, 0.6, 0.6, true)
+		GameTooltip:AddLine(L["Nombre de téléports prêts par personnage."], 1, 1, 1)
+		GameTooltip:AddLine(L["Clic : replier ou déplier la section."], 0.6, 0.6, 0.6)
 	else
 		local destination = ns.DESTINATION_BY_ID[data.id]
 		GameTooltip:AddLine(DestinationLabel(destination))
 		local description = destination.describe and C_Spell.GetSpellDescription
 			and C_Spell.GetSpellDescription(destination.sources[1].spell)
 		if description and description ~= "" then
-			GameTooltip:AddLine(description, 0.6, 0.6, 0.6, true)
+			GameTooltip:AddLine(description, 0.6, 0.6, 0.6)
 		end
 		for _, key in ipairs(columns) do
 			local state, known = StateOf(key, data.id)
@@ -638,12 +638,12 @@ local function ShowRowTooltip(row)
 			GameTooltip:AddDoubleLine(P.GetDisplayName(key), right, 1, 1, 1, 1, 1, 1)
 		end
 		GameTooltip:AddLine(" ")
-		GameTooltip:AddLine(L["Clic : utiliser votre meilleur moyen."], 1, 1, 1, true)
+		GameTooltip:AddLine(L["Clic : utiliser votre meilleur moyen."], 1, 1, 1)
 		if not requested and #columns > 1 then
-			GameTooltip:AddLine(L["Les autres fenêtres de l'équipe reçoivent cette ligne, prête à cliquer."], 1, 1, 1, true)
+			GameTooltip:AddLine(L["Les autres fenêtres de l'équipe reçoivent cette ligne, prête à cliquer."], 1, 1, 1)
 		end
 		GameTooltip:AddLine(L["Macro pour toutes les fenêtres : %s"]:format("/click PolypodeTeleport_" .. data.id),
-			0.6, 0.6, 0.6, true)
+			0.6, 0.6, 0.6)
 	end
 	P.ShowTooltip()
 end
