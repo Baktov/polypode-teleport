@@ -1,4 +1,4 @@
-## Interface: 120000, 16001
+## Interface: 120107, 16001
 ## Title: Polypode Téléports
 ## Title-enUS: Polypode Teleports
 ## Title-enGB: Polypode Teleports
